@@ -1,0 +1,259 @@
+/* Stylesheet specifically designed for the high-fidelity A4/Letter resume layout */
+
+.resume-container {
+  font-family: 'Georgia', 'Times New Roman', Times, serif;
+  color: #000000;
+  line-height: 1.25;
+  font-size: 10.5pt;
+  padding: 0.3in 0.4in;
+  background-color: #ffffff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 8.5in;
+  min-height: 11in;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* Print margins & page setups */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .resume-container, .resume-container * {
+    visibility: visible;
+  }
+  .resume-container {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0.3in 0.4in;
+    box-shadow: none;
+    font-size: 10pt; /* slightly smaller for print fit */
+  }
+  @page {
+    size: letter;
+    margin: 0;
+  }
+}
+
+/* Header section styling */
+.resume-header {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.resume-modern {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  padding: 0.3in 0.35in;
+}
+
+.resume-modern .resume-header {
+  text-align: left;
+  border-bottom: 2px solid #2563eb;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+
+.resume-modern .resume-name {
+  font-size: 19pt;
+  text-transform: none;
+  letter-spacing: 0;
+  color: #111827;
+}
+
+.resume-modern .resume-headline {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.resume-modern .resume-contact {
+  color: #4b5563;
+}
+
+.resume-modern .resume-section-title {
+  border-bottom: none;
+  color: #2563eb;
+  text-transform: none;
+  font-size: 10pt;
+  margin-bottom: 4px;
+}
+
+.resume-modern .resume-item-title {
+  color: #111827;
+}
+
+.resume-compact {
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 0.25in 0.3in;
+  font-size: 9.5pt;
+}
+
+.resume-compact .resume-header {
+  text-align: left;
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #6b7280;
+}
+
+.resume-compact .resume-name {
+  font-size: 18pt;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.resume-compact .resume-section {
+  margin-top: 8px;
+  margin-bottom: 4px;
+}
+
+.resume-compact .resume-section-title {
+  font-size: 10pt;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #d1d5db;
+  padding-bottom: 2px;
+}
+
+.resume-compact .resume-item-row {
+  display: block;
+}
+
+.resume-compact .resume-item-right {
+  display: block;
+  margin-top: 1px;
+}
+
+.resume-compact .resume-bullets {
+  padding-left: 12px;
+}
+
+.resume-name {
+  font-size: 20pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+
+.resume-headline {
+  font-size: 10.5pt;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.resume-contact {
+  font-size: 9pt;
+  color: #333333;
+}
+
+.resume-contact-link {
+  color: inherit;
+  text-decoration: underline;
+}
+
+/* Divider rules */
+.resume-section {
+  margin-top: 10px;
+  margin-bottom: 6px;
+}
+
+.resume-section-title {
+  font-size: 11pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+  padding-bottom: 1px;
+  border-bottom: 0.8px solid #333333;
+}
+
+/* Lists and details */
+.resume-summary {
+  font-size: 9.5pt;
+  text-align: justify;
+  margin-bottom: 8px;
+}
+
+/* Technical skills grid */
+.resume-skills-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 8px;
+}
+
+.resume-skills-row {
+  vertical-align: top;
+}
+
+.resume-skills-category {
+  font-weight: bold;
+  width: 25%;
+  padding: 2px 0;
+  font-size: 9.5pt;
+}
+
+.resume-skills-list {
+  width: 75%;
+  padding: 2px 0;
+  font-size: 9.5pt;
+}
+
+/* Professional experience and projects */
+.resume-item {
+  margin-bottom: 8px;
+}
+
+.resume-item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.resume-item-title {
+  font-weight: bold;
+  font-size: 10pt;
+}
+
+.resume-item-right {
+  font-size: 9.5pt;
+  font-weight: normal;
+}
+
+.resume-item-subtitle {
+  font-style: italic;
+  font-size: 9.5pt;
+  margin-bottom: 2px;
+}
+
+.resume-bullets {
+  margin: 0;
+  padding-left: 15px;
+  font-size: 9.5pt;
+}
+
+.resume-bullets li {
+  margin-bottom: 2px;
+  text-align: justify;
+  list-style-type: disc;
+}
+
+/* Highlights for AI edits */
+.nugatory-highlight {
+  background-color: #fee2e2;
+  text-decoration: line-through;
+  color: #991b1b;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.nugatory-highlight:hover {
+  background-color: #fecaca;
+}
+
+.usp-highlight {
+  border-left: 3px solid #10b981;
+  padding-left: 6px;
+  background-color: #ecfdf5;
+}
